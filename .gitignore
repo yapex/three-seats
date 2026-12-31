@@ -1,0 +1,28 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Runtime & secrets
+.env
+.env.local
+data/
+reviews/
+*.sqlite
+*.sqlite3
+*.db
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+{
+  "name": "ThreeSeats 家庭扑克道场",
+  "short_name": "ThreeSeats",
+  "description": "亲子德州扑克启蒙、概率思维与 AI 教练陪伴道场",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#17594A",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

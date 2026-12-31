@@ -1,0 +1,254 @@
+[
+  {
+    "term_id": "preflop",
+    "zh_plain": "发底牌圈",
+    "zh_pro": "翻前",
+    "en_term": "Preflop",
+    "one_line_example": "桌面还没翻出公共牌，大家只看自己手里的两张暗牌。",
+    "min_level": 1,
+    "aliases": ["Pre-flop"]
+  },
+  {
+    "term_id": "flop",
+    "zh_plain": "翻出前三张公牌",
+    "zh_pro": "翻牌圈",
+    "en_term": "Flop",
+    "one_line_example": "桌面一次亮出 3 张大家都能用的公共牌。",
+    "min_level": 1,
+    "aliases": []
+  },
+  {
+    "term_id": "turn",
+    "zh_plain": "第四张公牌",
+    "zh_pro": "转牌圈",
+    "en_term": "Turn",
+    "one_line_example": "桌面亮出第 4 张公共牌，离揭晓只差最后一张。",
+    "min_level": 1,
+    "aliases": []
+  },
+  {
+    "term_id": "river",
+    "zh_plain": "最后一张公牌",
+    "zh_pro": "河牌圈",
+    "en_term": "River",
+    "one_line_example": "第 5 张公共牌发完，所有牌面定型，不能再等救命牌了。",
+    "min_level": 1,
+    "aliases": []
+  },
+  {
+    "term_id": "fold",
+    "zh_plain": "果断扔牌止损",
+    "zh_pro": "弃牌",
+    "en_term": "Fold",
+    "one_line_example": "觉得这把不划算，直接放下手牌保住剩下的能量豆。",
+    "min_level": 1,
+    "aliases": []
+  },
+  {
+    "term_id": "check",
+    "zh_plain": "免费看下一张",
+    "zh_pro": "过牌",
+    "en_term": "Check",
+    "one_line_example": "前面没人加注，我不花能量豆把行动权传给下一个人。",
+    "min_level": 1,
+    "aliases": []
+  },
+  {
+    "term_id": "call",
+    "zh_plain": "跟着放同样多的豆",
+    "zh_pro": "跟注",
+    "en_term": "Call",
+    "one_line_example": "对方放了 20 颗豆，我也补齐 20 颗继续留在牌局里。",
+    "min_level": 1,
+    "aliases": []
+  },
+  {
+    "term_id": "raise",
+    "zh_plain": "把门槛抬高",
+    "zh_pro": "加注",
+    "en_term": "Raise",
+    "one_line_example": "我觉得牌不错或想施压，把这圈要投入的能量豆提高。",
+    "min_level": 1,
+    "aliases": []
+  },
+  {
+    "term_id": "all_in",
+    "zh_plain": "全部能量豆压上",
+    "zh_pro": "全下",
+    "en_term": "All-in",
+    "one_line_example": "把手边剩下的能量豆一次性全推出去，不能再多输也不会少赢应得那份。",
+    "min_level": 1,
+    "aliases": ["All in"]
+  },
+  {
+    "term_id": "bluff",
+    "zh_plain": "虚张声势吓跑对手",
+    "zh_pro": "诈唬",
+    "en_term": "Bluff",
+    "one_line_example": "手里其实没凑成大牌，但装作很强的样子逼对方扔牌。",
+    "min_level": 1,
+    "aliases": []
+  },
+  {
+    "term_id": "side_pot",
+    "zh_plain": "分锅池",
+    "zh_pro": "边池",
+    "en_term": "Side Pot",
+    "one_line_example": "有人豆子少提前全下了，剩下豆子多的人多出来的赌注单独放进第二个锅。",
+    "min_level": 2,
+    "aliases": []
+  },
+  {
+    "term_id": "button",
+    "zh_plain": "最后出手的黄金位",
+    "zh_pro": "庄位",
+    "en_term": "Button",
+    "one_line_example": "拿圆片的人在后面几圈都能最后说话，能先看清大家动作再决定。",
+    "min_level": 2,
+    "aliases": ["BTN"]
+  },
+  {
+    "term_id": "small_blind",
+    "zh_plain": "半份强制开局豆",
+    "zh_pro": "小盲注",
+    "en_term": "Small Blind",
+    "one_line_example": "庄位左手边第一位每局开始先垫一半底注，让牌桌动起来。",
+    "min_level": 2,
+    "aliases": ["SB"]
+  },
+  {
+    "term_id": "big_blind",
+    "zh_plain": "整份强制开局豆",
+    "zh_pro": "大盲注",
+    "en_term": "Big Blind",
+    "one_line_example": "小盲左手边垫整份底注，确保每局锅里一开始就有豆子可抢。",
+    "min_level": 2,
+    "aliases": ["BB"]
+  },
+  {
+    "term_id": "pot_odds",
+    "zh_plain": "划算线（回本比例）",
+    "zh_pro": "底池赔率",
+    "en_term": "Pot Odds",
+    "one_line_example": "花 10 颗豆去抢 30 颗总底池，只要 3 次里赢 1 次（33%）就不亏。",
+    "min_level": 2,
+    "aliases": []
+  },
+  {
+    "term_id": "outs",
+    "zh_plain": "救命牌",
+    "zh_pro": "补牌",
+    "en_term": "Outs",
+    "one_line_example": "手里有 4 张红桃，牌堆外面剩下的 9 张红桃就是你的救命牌。",
+    "min_level": 2,
+    "aliases": []
+  },
+  {
+    "term_id": "equity",
+    "zh_plain": "翻盘胜算",
+    "zh_pro": "胜率",
+    "en_term": "Equity",
+    "one_line_example": "如果把剩下的牌重发 100 遍，你平均能赢下多少遍。",
+    "min_level": 2,
+    "aliases": []
+  },
+  {
+    "term_id": "kicker",
+    "zh_plain": "平手时的比大小副牌",
+    "zh_pro": "踢脚牌",
+    "en_term": "Kicker",
+    "one_line_example": "两个人都是一对 A，谁手里另一张单牌更大谁就赢。",
+    "min_level": 2,
+    "aliases": []
+  },
+  {
+    "term_id": "position",
+    "zh_plain": "出手先后优势",
+    "zh_pro": "位置",
+    "en_term": "Position",
+    "one_line_example": "越靠后出手越能先观察别人表情和下注，信息更多。",
+    "min_level": 2,
+    "aliases": []
+  },
+  {
+    "term_id": "cbet",
+    "zh_plain": "趁热追击下注",
+    "zh_pro": "持续下注",
+    "en_term": "C-bet",
+    "one_line_example": "翻前是你先加注的，翻牌后继续下一注保持进攻气势。",
+    "min_level": 3,
+    "aliases": ["c-bet", "cbet", "continuation bet"]
+  },
+  {
+    "term_id": "three_bet",
+    "zh_plain": "反手再加码",
+    "zh_pro": "反加注",
+    "en_term": "3-bet",
+    "one_line_example": "前面已经有人加注了，你不仅跟，还再往上抬一次价。",
+    "min_level": 3,
+    "aliases": ["3bet", "3-Bet"]
+  },
+  {
+    "term_id": "vpip",
+    "zh_plain": "爱凑热闹指数",
+    "zh_pro": "入池率",
+    "en_term": "VPIP",
+    "one_line_example": "每 10 手牌里这个陪练主动参与了几手，越高越爱玩。",
+    "min_level": 3,
+    "aliases": []
+  },
+  {
+    "term_id": "pfr",
+    "zh_plain": "开局抢攻指数",
+    "zh_pro": "翻前加注率",
+    "en_term": "PFR",
+    "one_line_example": "每 10 手牌里翻前主动加注的次数，能看出谁最凶。",
+    "min_level": 3,
+    "aliases": []
+  },
+  {
+    "term_id": "range",
+    "zh_plain": "对手可能拿的牌清单",
+    "zh_pro": "手牌范围",
+    "en_term": "Range",
+    "one_line_example": "别只猜对方拿某 1 手具体牌，而是列出他这样下注可能拿的一组牌。",
+    "min_level": 3,
+    "aliases": []
+  },
+  {
+    "term_id": "value_bet",
+    "zh_plain": "拿好牌多赚点豆",
+    "zh_pro": "价值下注",
+    "en_term": "Value Bet",
+    "one_line_example": "你觉得自己牌更大，下个对方愿意跟的注，多收点能量豆。",
+    "min_level": 3,
+    "aliases": []
+  },
+  {
+    "term_id": "spr",
+    "zh_plain": "手头豆子够打几轮",
+    "zh_pro": "筹码底池比",
+    "en_term": "SPR",
+    "one_line_example": "你剩下的能量豆除以当前底池，数字越小越容易早早全下。",
+    "min_level": 4,
+    "aliases": []
+  },
+  {
+    "term_id": "blocker",
+    "zh_plain": "手里掐着对手想要的牌",
+    "zh_pro": "阻挡牌",
+    "en_term": "Blocker",
+    "one_line_example": "桌上 3 张红桃，你手里正好有红桃 A，对手就不可能凑成最大同花。",
+    "min_level": 4,
+    "aliases": []
+  },
+  {
+    "term_id": "icm",
+    "zh_plain": "保命比抢豆更值钱",
+    "zh_pro": "锦标赛筹码模型",
+    "en_term": "ICM",
+    "one_line_example": "淘汰赛里输光就出局，手里最后一点豆子的保命价值比平时高。",
+    "min_level": 4,
+    "aliases": []
+  }
+]

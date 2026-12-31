@@ -1,0 +1,34 @@
+[project]
+name = "three-seats"
+version = "0.1.0"
+description = "Family-friendly No-Limit Texas Hold'em dojo with deterministic poker engine, hireable AI coaches, timeline replay, and parental guardrails."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "httpx>=0.28.0",
+    "pokerkit>=0.6.0",
+    "pydantic>=2.9.0",
+    "uvicorn[standard]>=0.32.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[project.scripts]
+threeseats-server = "threeseats.server.main:run"
+threeseats-admin = "threeseats.admin_cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["backend/threeseats"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
